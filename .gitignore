@@ -1,0 +1,22 @@
+# Dependencies & build outputs
+node_modules/
+build/
+dist/
+.zeus/
+
+# Signing keys & certificates (keep private keys out of git!)
+private.pem
+certificate.pem
+sign/
+*.pem
+*.p12
+
+# Nix build symlinks
+result
+result-*
+
+# Logs & OS/editor clutter
+*.log
+.DS_Store
+.vscode/
+.idea/
