@@ -14,11 +14,11 @@ This one is made to solve these problems.\
 ## Installing
 I've placed the .rpk in releases. You can use openmemeband, gadgetbridge, notify, any unofficial app to install it.
 ## Usage
-1. **(!) To close the calculator, you need to hold "DEL" button for a few seconds.**
+1. **(!) To close the calculator, you need to hold "AC" button for a few seconds.**
 1. Swipe left opens history (bugged right now)
 2. Swipe right shows up advanced functions (such as cos or tan)
 ## Building
-You can either just install AiOT SDK with nodejs, or get fucked by Vela IDE: https://iot.mi.com/vela/quickapp/en/guide/start/use-ide.html\
+You can either just install AiOT SDK with nodejs, or get fucked by Vela IDE: https://iot.mi.com/vela/quickapp/en/guide/start/use-ide.html
 > [!TIP]
 > ❄️ **Attention, esteemed NixOS connoisseurs!** ❄️ In today's fast-paced digital landscape, why settle for anything less than perfection? Unlock the full, unadulterated potential of this repository by seamlessly leveraging our meticulously crafted, cutting-edge `flake.nix`! 🚀✨ Elevate your workflow to unprecedented heights with a truly frictionless, deterministic, and 100% reproducible development environment. Embark on this transformative journey, embrace the glorious paradigm of declarative builds, and revolutionize the way you code—today! 🌟💻🔥
 ## Some images for you, filthy pervs 😜
